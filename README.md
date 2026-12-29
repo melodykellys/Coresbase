@@ -7,3 +7,4 @@ Play the game: coresbase.vercel.app
 
 Coresbase is currently in active development. We are open to feedback, suggestions, and collaboration!.
 
+Technical Reality Check Coming Soon...
